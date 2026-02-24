@@ -5,7 +5,10 @@ Validate parity of translation keys across locales: reports missing, empty, and 
 [![npm version](https://img.shields.io/npm/v/i18n-parity.svg)](https://www.npmjs.com/package/i18n-parity)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> **Note:** Built for [next-intl](https://next-intl.dev/) but works with any JSON-based i18n setup.
+> [!NOTE]
+> 1. This tool is an open-source version derived from a private commercial solution used internally.
+>
+> 2. Built for [next-intl](https://next-intl.dev/) but works with any JSON-based i18n setup.
 
 Feel free to contribute or contact me.
 
